@@ -1,0 +1,16 @@
+KNN voice clips were generated with the Piper speech engine and changed in pitch, speed and tone.
+
+Voice models: https://github.com/rhasspy/piper/releases/tag/v0.0.2
+
+Reporter: es-carlfm-x-low. Dataset: public domain,
+https://github.com/carlfm01/my-speech-datasets
+
+Adverts: es-mls_10246-low. Fan letters: es-mls_9972-low.
+Dataset: OpenSLR 94, CC BY 4.0, http://www.openslr.org/94/
+https://creativecommons.org/licenses/by/4.0/
+
+Made with help from Claude, an AI assistant.
+
+Anchor (Orla): es_ES-davefx-medium. Crew answers: es_MX-ald-medium.
+Piper voice models, taken from the Lonapse 1.2.1 download.
+Model cards: https://huggingface.co/rhasspy/piper-voices

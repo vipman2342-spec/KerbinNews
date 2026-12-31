@@ -1,0 +1,10 @@
+# KNN settings. Also set from the KNN button in game.
+interviews=on
+news=on
+adverts=on
+letters=on
+signon=on
+destinations=on
+crew=on
+recaps=on
+minutes=3.5

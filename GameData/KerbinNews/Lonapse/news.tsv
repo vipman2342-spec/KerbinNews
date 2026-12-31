@@ -1,0 +1,113 @@
+id	line	scene	seq	speaker	trigger	channel	on	to	when	prefer	spanish	english	band	type	gender	phase	cause	job	trait	topic	core	beep	body	who	cooldown	priority	registration
+knn_liftoff1a_meta	knn_liftoff1a_meta	knn_liftoff1a_meta	1		meta	radio	knn.liftoff1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_liftoff1a	knn_liftoff1a	knn_liftoff1a	1	mission_control	event	radio	knn.liftoff1a			0	Sí. Bueno, hay un plan.	[Mission Control] Yes. Well, there is a plan.	calm	chatter	both	any	any	any	any	any	any						
+knn_liftoff2a_meta	knn_liftoff2a_meta	knn_liftoff2a_meta	1		meta	radio	knn.liftoff2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_liftoff2a	knn_liftoff2a	knn_liftoff2a	1	mission_control	event	radio	knn.liftoff2a			0	El ruido significa que funciona.	[Mission Control] The noise means it works.	calm	chatter	both	any	any	any	any	any	any						
+knn_staging1a_meta	knn_staging1a_meta	knn_staging1a_meta	1		meta	radio	knn.staging1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_staging1a	knn_staging1a	knn_staging1a	1	mission_control	event	radio	knn.staging1a			0	Totalmente. Era una etapa vacía.	[Mission Control] Completely. That was an empty stage.	calm	chatter	both	any	any	any	any	any	any						
+knn_staging2a_meta	knn_staging2a_meta	knn_staging2a_meta	1		meta	radio	knn.staging2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_staging2a	knn_staging2a	knn_staging2a	1	mission_control	event	radio	knn.staging2a			0	Lejos de su antena, esperamos.	[Mission Control] Away from your antenna, we hope.	calm	chatter	both	any	any	any	any	any	any						
+knn_sound1a_meta	knn_sound1a_meta	knn_sound1a_meta	1		meta	radio	knn.sound1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_sound1a	knn_sound1a	knn_sound1a	1	mission_control	event	radio	knn.sound1a			0	Sí. No hace falta arreglarla.	[Mission Control] Yes. It does not need repairing.	calm	chatter	both	any	any	any	any	any	any						
+knn_sound2a_meta	knn_sound2a_meta	knn_sound2a_meta	1		meta	radio	knn.sound2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_sound2a	knn_sound2a	knn_sound2a	1	mission_control	event	radio	knn.sound2a			0	Más que el sonido. La tripulación ni se entera.	[Mission Control] Faster than sound. The crew barely noticed.	calm	chatter	both	any	any	any	any	any	any						
+knn_space1a_meta	knn_space1a_meta	knn_space1a_meta	1		meta	radio	knn.space1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_space1a	knn_space1a	knn_space1a	1	mission_control	event	radio	knn.space1a			0	Sí. Ya no hay aire ahí fuera.	[Mission Control] Yes. There is no air out there.	calm	chatter	both	any	any	any	any	any	any						
+knn_space2a_meta	knn_space2a_meta	knn_space2a_meta	1		meta	radio	knn.space2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_space2a	knn_space2a	knn_space2a	1	mission_control	event	radio	knn.space2a			0	Todo. Y nuestro aparcamiento muy pequeño.	[Mission Control] Everything. Our car park looks tiny.	calm	chatter	both	any	any	any	any	any	any						
+knn_orbit1a_meta	knn_orbit1a_meta	knn_orbit1a_meta	1		meta	radio	knn.orbit1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_orbit1a	knn_orbit1a	knn_orbit1a	1	mission_control	event	radio	knn.orbit1a			0	Confirmado. Órbita de {body}.	[Mission Control] Confirmed. Orbit around {body}.	calm	chatter	both	any	any	any	any	any	any						
+knn_orbit2a_meta	knn_orbit2a_meta	knn_orbit2a_meta	1		meta	radio	knn.orbit2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_orbit2a	knn_orbit2a	knn_orbit2a	1	mission_control	event	radio	knn.orbit2a			0	Orgullo. Y mucha sorpresa.	[Mission Control] Proud. And very surprised.	calm	chatter	both	any	any	any	any	any	any						
+knn_escape1a_meta	knn_escape1a_meta	knn_escape1a_meta	1		meta	radio	knn.escape1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_escape1a	knn_escape1a	knn_escape1a	1	mission_control	event	radio	knn.escape1a			0	Sí, y con permiso.	[Mission Control] Yes, and with permission.	calm	chatter	both	any	any	any	any	any	any						
+knn_escape2a_meta	knn_escape2a_meta	knn_escape2a_meta	1		meta	radio	knn.escape2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_escape2a	knn_escape2a	knn_escape2a	1	mission_control	event	radio	knn.escape2a			0	No preparen la cena todavía.	[Mission Control] Do not start dinner yet.	calm	chatter	both	any	any	any	any	any	any						
+knn_soi1a_meta	knn_soi1a_meta	knn_soi1a_meta	1		meta	radio	knn.soi1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_soi1a	knn_soi1a	knn_soi1a	1	mission_control	event	radio	knn.soi1a			0	Cierto. Manda saludos.	[Mission Control] True. They send their regards.	calm	chatter	both	any	any	any	any	any	any						
+knn_soi2a_meta	knn_soi2a_meta	knn_soi2a_meta	1		meta	radio	knn.soi2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_soi2a	knn_soi2a	knn_soi2a	1	mission_control	event	radio	knn.soi2a			0	Rocas. Con suerte, rocas nuevas.	[Mission Control] Rocks. With luck, new rocks.	calm	chatter	both	any	any	any	any	any	any						
+knn_reentry1a_meta	knn_reentry1a_meta	knn_reentry1a_meta	1		meta	radio	knn.reentry1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_reentry1a	knn_reentry1a	knn_reentry1a	1	mission_control	event	radio	knn.reentry1a			0	Para eso está el escudo térmico.	[Mission Control] That is what the heat shield is for.	calm	chatter	both	any	any	any	any	any	any						
+knn_reentry2a_meta	knn_reentry2a_meta	knn_reentry2a_meta	1		meta	radio	knn.reentry2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_reentry2a	knn_reentry2a	knn_reentry2a	1	mission_control	event	radio	knn.reentry2a			0	Es calor. Esperamos que solo por fuera.	[Mission Control] That is heat. Only on the outside, we hope.	calm	chatter	both	any	any	any	any	any	any						
+knn_chute1a_meta	knn_chute1a_meta	knn_chute1a_meta	1		meta	radio	knn.chute1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_chute1a	knn_chute1a	knn_chute1a	1	mission_control	event	radio	knn.chute1a			0	Muy buenas. Alguien se acordó.	[Mission Control] Very good. Somebody remembered it.	calm	chatter	both	any	any	any	any	any	any						
+knn_chute2a_meta	knn_chute2a_meta	knn_chute2a_meta	1		meta	radio	knn.chute2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_chute2a	knn_chute2a	knn_chute2a	1	mission_control	event	radio	knn.chute2a			0	Poco, y despacio.	[Mission Control] Not long, and nice and slow.	calm	chatter	both	any	any	any	any	any	any						
+knn_landed_away1a_meta	knn_landed_away1a_meta	knn_landed_away1a_meta	1		meta	radio	knn.landed_away1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_landed_away1a	knn_landed_away1a	knn_landed_away1a	1	mission_control	event	radio	knn.landed_away1a			0	Sí. Es un gran día.	[Mission Control] Yes. It is a great day.	calm	chatter	both	any	any	any	any	any	any						
+knn_landed_away2a_meta	knn_landed_away2a_meta	knn_landed_away2a_meta	1		meta	radio	knn.landed_away2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_landed_away2a	knn_landed_away2a	knn_landed_away2a	1	mission_control	event	radio	knn.landed_away2a			0	Casi entera. Eso es un éxito.	[Mission Control] Mostly in one piece. That counts.	calm	chatter	both	any	any	any	any	any	any						
+knn_home1a_meta	knn_home1a_meta	knn_home1a_meta	1		meta	radio	knn.home1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_home1a	knn_home1a	knn_home1a	1	mission_control	event	radio	knn.home1a			0	Afirmativo. Todos pueden respirar.	[Mission Control] Affirmative. Everyone can breathe.	calm	chatter	both	any	any	any	any	any	any						
+knn_home2a_meta	knn_home2a_meta	knn_home2a_meta	1		meta	radio	knn.home2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_home2a	knn_home2a	knn_home2a	1	mission_control	event	radio	knn.home2a			0	Revisar la nave. Después, merienda.	[Mission Control] Check the craft. Then snacks.	calm	chatter	both	any	any	any	any	any	any						
+knn_splash1a_meta	knn_splash1a_meta	knn_splash1a_meta	1		meta	radio	knn.splash1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_splash1a	knn_splash1a	knn_splash1a	1	mission_control	event	radio	knn.splash1a			0	Ahora sí.	[Mission Control] It is now.	calm	chatter	both	any	any	any	any	any	any						
+knn_splash2a_meta	knn_splash2a_meta	knn_splash2a_meta	1		meta	radio	knn.splash2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_splash2a	knn_splash2a	knn_splash2a	1	mission_control	event	radio	knn.splash2a			0	De momento sí.	[Mission Control] So far, yes.	calm	chatter	both	any	any	any	any	any	any						
+knn_eva1a_meta	knn_eva1a_meta	knn_eva1a_meta	1		meta	radio	knn.eva1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_eva1a	knn_eva1a	knn_eva1a	1	mission_control	event	radio	knn.eva1a			0	Un paseo. Con casco, claro.	[Mission Control] A walk. With a helmet, of course.	calm	chatter	both	any	any	any	any	any	any						
+knn_eva2a_meta	knn_eva2a_meta	knn_eva2a_meta	1		meta	radio	knn.eva2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_eva2a	knn_eva2a	knn_eva2a	1	mission_control	event	radio	knn.eva2a			0	Por eso decimos que no se suelte.	[Mission Control] That is why we say hold on.	calm	chatter	both	any	any	any	any	any	any						
+knn_board1a_meta	knn_board1a_meta	knn_board1a_meta	1		meta	radio	knn.board1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_board1a	knn_board1a	knn_board1a	1	mission_control	event	radio	knn.board1a			0	Sí, ya está dentro con la puerta cerrada.	[Mission Control] Yes, safely inside with the door shut.	calm	chatter	both	any	any	any	any	any	any						
+knn_board2a_meta	knn_board2a_meta	knn_board2a_meta	1		meta	radio	knn.board2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_board2a	knn_board2a	knn_board2a	1	mission_control	event	radio	knn.board2a			0	Datos. Y polvo en las botas.	[Mission Control] Data. And dusty boots.	calm	chatter	both	any	any	any	any	any	any						
+knn_flag1a_meta	knn_flag1a_meta	knn_flag1a_meta	1		meta	radio	knn.flag1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_flag1a	knn_flag1a	knn_flag1a	1	mission_control	event	radio	knn.flag1a			0	Que hemos estado aquí.	[Mission Control] That we were here.	calm	chatter	both	any	any	any	any	any	any						
+knn_flag2a_meta	knn_flag2a_meta	knn_flag2a_meta	1		meta	radio	knn.flag2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_flag2a	knn_flag2a	knn_flag2a	1	mission_control	event	radio	knn.flag2a			0	Más o menos. No lo publiquen.	[Mission Control] Roughly. Do not print that.	calm	chatter	both	any	any	any	any	any	any						
+knn_dock1a_meta	knn_dock1a_meta	knn_dock1a_meta	1		meta	radio	knn.dock1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_dock1a	knn_dock1a	knn_dock1a	1	mission_control	event	radio	knn.dock1a			0	Confirmado. Un encaje precioso.	[Mission Control] Confirmed. A lovely fit.	calm	chatter	both	any	any	any	any	any	any						
+knn_dock2a_meta	knn_dock2a_meta	knn_dock2a_meta	1		meta	radio	knn.dock2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_dock2a	knn_dock2a	knn_dock2a	1	mission_control	event	radio	knn.dock2a			0	Solo los primeros veinte intentos.	[Mission Control] Only the first twenty tries.	calm	chatter	both	any	any	any	any	any	any						
+knn_undock1a_meta	knn_undock1a_meta	knn_undock1a_meta	1		meta	radio	knn.undock1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_undock1a	knn_undock1a	knn_undock1a	1	mission_control	event	radio	knn.undock1a			0	Sí. Cada uno por su camino.	[Mission Control] Yes. Each going their own way.	calm	chatter	both	any	any	any	any	any	any						
+knn_undock2a_meta	knn_undock2a_meta	knn_undock2a_meta	1		meta	radio	knn.undock2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_undock2a	knn_undock2a	knn_undock2a	1	mission_control	event	radio	knn.undock2a			0	Preguntaremos por los bocadillos.	[Mission Control] We will ask about the sandwiches.	calm	chatter	both	any	any	any	any	any	any						
+knn_science1a_meta	knn_science1a_meta	knn_science1a_meta	1		meta	radio	knn.science1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_science1a	knn_science1a	knn_science1a	1	mission_control	event	radio	knn.science1a			0	Que hace falta estudiarlos más.	[Mission Control] That it needs more study.	calm	chatter	both	any	any	any	any	any	any						
+knn_science2a_meta	knn_science2a_meta	knn_science2a_meta	1		meta	radio	knn.science2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_science2a	knn_science2a	knn_science2a	1	mission_control	event	radio	knn.science2a			0	Mucho. Uno hasta ha sonreído.	[Mission Control] Very. One of them smiled.	calm	chatter	both	any	any	any	any	any	any						
+knn_low_fuel1a_meta	knn_low_fuel1a_meta	knn_low_fuel1a_meta	1		meta	radio	knn.low_fuel1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_low_fuel1a	knn_low_fuel1a	knn_low_fuel1a	1	mission_control	event	radio	knn.low_fuel1a			0	Queda poco. Lo estamos calculando.	[Mission Control] Not much left. We are doing the maths.	calm	chatter	both	any	any	any	any	any	any						
+knn_low_fuel2a_meta	knn_low_fuel2a_meta	knn_low_fuel2a_meta	1		meta	radio	knn.low_fuel2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_low_fuel2a	knn_low_fuel2a	knn_low_fuel2a	1	mission_control	event	radio	knn.low_fuel2a			0	Con cuidado y buenas cuentas.	[Mission Control] With care and good sums.	calm	chatter	both	any	any	any	any	any	any						
+knn_low_power1a_meta	knn_low_power1a_meta	knn_low_power1a_meta	1		meta	radio	knn.low_power1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_low_power1a	knn_low_power1a	knn_low_power1a	1	mission_control	event	radio	knn.low_power1a			0	Sí. Buscan el sol.	[Mission Control] Yes. They are looking for the Sun.	calm	chatter	both	any	any	any	any	any	any						
+knn_low_power2a_meta	knn_low_power2a_meta	knn_low_power2a_meta	1		meta	radio	knn.low_power2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_low_power2a	knn_low_power2a	knn_low_power2a	1	mission_control	event	radio	knn.low_power2a			0	La luz que nadie usa.	[Mission Control] The light nobody uses.	calm	chatter	both	any	any	any	any	any	any						
+knn_high_g1a_meta	knn_high_g1a_meta	knn_high_g1a_meta	1		meta	radio	knn.high_g1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_high_g1a	knn_high_g1a	knn_high_g1a	1	mission_control	event	radio	knn.high_g1a			0	Con la cara muy aplastada.	[Mission Control] With very squashed faces.	calm	chatter	both	any	any	any	any	any	any						
+knn_high_g2a_meta	knn_high_g2a_meta	knn_high_g2a_meta	1		meta	radio	knn.high_g2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_high_g2a	knn_high_g2a	knn_high_g2a	1	mission_control	event	radio	knn.high_g2a			0	El piloto dice que sí.	[Mission Control] The pilot says yes.	calm	chatter	both	any	any	any	any	any	any						
+knn_rover1a_meta	knn_rover1a_meta	knn_rover1a_meta	1		meta	radio	knn.rover1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_rover1a	knn_rover1a	knn_rover1a	1	mission_control	event	radio	knn.rover1a			0	Aquí no hay multas.	[Mission Control] There are no speeding tickets here.	calm	chatter	both	any	any	any	any	any	any						
+knn_rover2a_meta	knn_rover2a_meta	knn_rover2a_meta	1		meta	radio	knn.rover2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_rover2a	knn_rover2a	knn_rover2a	1	mission_control	event	radio	knn.rover2a			0	Con muchos saltos.	[Mission Control] Very bouncy.	calm	chatter	both	any	any	any	any	any	any						
+knn_crash1a_meta	knn_crash1a_meta	knn_crash1a_meta	1		meta	radio	knn.crash1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_crash1a	knn_crash1a	knn_crash1a	1	mission_control	event	radio	knn.crash1a			0	Lo estamos investigando.	[Mission Control] We are looking into it.	calm	chatter	both	any	any	any	any	any	any						
+knn_crash2a_meta	knn_crash2a_meta	knn_crash2a_meta	1		meta	radio	knn.crash2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_crash2a	knn_crash2a	knn_crash2a	1	mission_control	event	radio	knn.crash2a			0	El portavoz dice que era opcional.	[Mission Control] Our spokesman says it was optional.	calm	chatter	both	any	any	any	any	any	any						
+knn_lost1a_meta	knn_lost1a_meta	knn_lost1a_meta	1		meta	radio	knn.lost1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_lost1a	knn_lost1a	knn_lost1a	1	mission_control	event	radio	knn.lost1a			0	Sí. Es un día triste. No habrá más preguntas.	[Mission Control] Yes. It is a sad day. No more questions.	calm	chatter	both	any	any	any	any	any	any						
+knn_lost2a_meta	knn_lost2a_meta	knn_lost2a_meta	1		meta	radio	knn.lost2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_lost2a	knn_lost2a	knn_lost2a	1	mission_control	event	radio	knn.lost2a			0	Fueron muy valientes. Los recordaremos.	[Mission Control] They were very brave. We will remember them.	calm	chatter	both	any	any	any	any	any	any						
+knn_long_mission1a_meta	knn_long_mission1a_meta	knn_long_mission1a_meta	1		meta	radio	knn.long_mission1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_long_mission1a	knn_long_mission1a	knn_long_mission1a	1	mission_control	event	radio	knn.long_mission1a			0	Sí. Quedan bocadillos.	[Mission Control] Yes. There are still sandwiches.	calm	chatter	both	any	any	any	any	any	any						
+knn_long_mission2a_meta	knn_long_mission2a_meta	knn_long_mission2a_meta	1		meta	radio	knn.long_mission2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_long_mission2a	knn_long_mission2a	knn_long_mission2a	1	mission_control	event	radio	knn.long_mission2a			0	Un poco. Sobre todo la ducha.	[Mission Control] A little. Mostly the shower.	calm	chatter	both	any	any	any	any	any	any						
+knn_big_crew1a_meta	knn_big_crew1a_meta	knn_big_crew1a_meta	1		meta	radio	knn.big_crew1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_big_crew1a	knn_big_crew1a	knn_big_crew1a	1	mission_control	event	radio	knn.big_crew1a			0	Caben. Nadie puede estirarse.	[Mission Control] They fit. Nobody can stretch.	calm	chatter	both	any	any	any	any	any	any						
+knn_big_crew2a_meta	knn_big_crew2a_meta	knn_big_crew2a_meta	1		meta	radio	knn.big_crew2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_big_crew2a	knn_big_crew2a	knn_big_crew2a	1	mission_control	event	radio	knn.big_crew2a			0	Quien tenga los bocadillos.	[Mission Control] Whoever has the sandwiches.	calm	chatter	both	any	any	any	any	any	any						
+knn_big_rocket1a_meta	knn_big_rocket1a_meta	knn_big_rocket1a_meta	1		meta	radio	knn.big_rocket1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_big_rocket1a	knn_big_rocket1a	knn_big_rocket1a	1	mission_control	event	radio	knn.big_rocket1a			0	Los ingenieros dicen que aún es pequeño.	[Mission Control] The engineers say it is still too small.	calm	chatter	both	any	any	any	any	any	any						
+knn_big_rocket2a_meta	knn_big_rocket2a_meta	knn_big_rocket2a_meta	1		meta	radio	knn.big_rocket2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_big_rocket2a	knn_big_rocket2a	knn_big_rocket2a	1	mission_control	event	radio	knn.big_rocket2a			0	Lo bastante para romper la báscula.	[Mission Control] Enough to break the scales.	calm	chatter	both	any	any	any	any	any	any						
+knn_mountain1a_meta	knn_mountain1a_meta	knn_mountain1a_meta	1		meta	radio	knn.mountain1a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_mountain1a	knn_mountain1a	knn_mountain1a	1	mission_control	event	radio	knn.mountain1a			0	Diremos que sí.	[Mission Control] We will say yes.	calm	chatter	both	any	any	any	any	any	any						
+knn_mountain2a_meta	knn_mountain2a_meta	knn_mountain2a_meta	1		meta	radio	knn.mountain2a			0			calm	chatter	both	any	any	any	any	any	any			mc	60	high	
+knn_mountain2a	knn_mountain2a	knn_mountain2a	1	mission_control	event	radio	knn.mountain2a			0	Preciosas. La bajada, ya veremos.	[Mission Control] Lovely. Getting down is another matter.	calm	chatter	both	any	any	any	any	any	any						

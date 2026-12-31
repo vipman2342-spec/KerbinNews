@@ -1,0 +1,188 @@
+liftoff1|[Finn, in the field] {vessel} has lifted off. Is everything going to plan?
+liftoff2|[Finn, in the field] The neighbours are asking about the noise.
+staging1|[Finn, in the field] {vessel} just dropped a piece. Is that normal?
+staging2|[Finn, in the field] Where is that stage going to land?
+sound1|[Finn, in the field] Has {vessel} broken the sound barrier?
+sound2|[Finn, in the field] How fast is {vessel} going?
+space1|[Finn, in the field] Can we say {vessel} is in space?
+space2|[Finn, in the field] What can they see from up there?
+orbit1|[Finn, in the field] Can you confirm {vessel} is in orbit?
+orbit2|[Finn, in the field] How do the engineers feel right now?
+escape1|[Finn, in the field] Is {vessel} leaving {body}?
+escape2|[Finn, in the field] Will {vessel} be back soon?
+soi1|[Finn, in the field] Is it true {vessel} has reached {body}?
+soi2|[Finn, in the field] What do they expect to find at {body}?
+reentry1|[Finn, in the field] {vessel} is entering the atmosphere. Are you worried?
+reentry2|[Finn, in the field] We can see {vessel} glowing in the sky.
+chute1|[Finn, in the field] {vessel} has a parachute open! Good news?
+chute2|[Finn, in the field] How long until {vessel} touches down?
+landed_away1|[Finn, in the field] Has {vessel} really landed on {body}?
+landed_away2|[Finn, in the field] What condition is the craft in?
+home1|[Finn, in the field] Is {vessel} back home?
+home2|[Finn, in the field] What happens first now?
+splash1|[Finn, in the field] {vessel} landed in the water. Was that planned?
+splash2|[Finn, in the field] Does the craft float?
+eva1|[Finn, in the field] Someone is outside the craft. Doing what?
+eva2|[Finn, in the field] Is it dangerous out there?
+board1|[Finn, in the field] Is the walk over?
+board2|[Finn, in the field] What did they bring back?
+flag1|[Finn, in the field] A flag on {body}! What does it mean?
+flag2|[Finn, in the field] Is the flag straight?
+dock1|[Finn, in the field] Can you confirm {vessel} has docked?
+dock2|[Finn, in the field] Was docking difficult?
+undock1|[Finn, in the field] {vessel} has undocked. All well?
+undock2|[Finn, in the field] Did they leave anything behind?
+science1|[Finn, in the field] Science data is coming in. What does it say?
+science2|[Finn, in the field] Are the scientists happy?
+low_fuel1|[Finn, in the field] Is it true {vessel} is low on fuel?
+low_fuel2|[Finn, in the field] Can {vessel} still get home?
+low_power1|[Finn, in the field] Is {vessel} running out of power?
+low_power2|[Finn, in the field] What gets switched off first?
+high_g1|[Finn, in the field] How is the crew handling those forces?
+high_g2|[Finn, in the field] Was that manoeuvre necessary?
+rover1|[Finn, in the field] Is {vessel} not going rather fast?
+rover2|[Finn, in the field] How is the drive in {vessel}?
+crash1|[Finn, in the field] We see damage on {vessel}. What happened?
+crash2|[Finn, in the field] Was that part important?
+lost1|[Finn, in the field] We hear a crew member has been lost.
+lost2|[Finn, in the field] Would you like to say something about the crew?
+ad1|[Ad: Jebediah Kerman's Junkyard] Nearly new parts. Do not ask where they came from.
+ad2|[Ad: Rockomax] If your rocket is not big, it is not Rockomax.
+ad3|[Ad: Kerbodyne] Huge tanks for huge plans.
+ad4|[Ad: Probodobodyne] Probes with no crew. Nobody complains.
+ad5|[Ad: C7 Aerospace] Wings that nearly always stay on.
+ad6|[Ad: O.M.B. Demolition] Decouplers that decouple. With enthusiasm.
+ad7|[Ad: STEADLER] Landing legs for people who land hard.
+ad8|[Ad: LightYear Tire] Tyres tested in places with no roads.
+ad9|[Ad: Vac-Co] Nobody sucks like we do. It is our job.
+ad10|[Ad: Sean's Cannery] Pressurised cans. Now also without fish.
+letter1|[KNN Mailbag] A young fan writes: when I grow up I want to be a pilot and not be scared.
+letter2|[KNN Mailbag] A farmer writes: a spent stage landed in my field. Can I keep it?
+letter3|[KNN Mailbag] A grandmother writes: tell the crew to dress warmly.
+letter4|[KNN Mailbag] A listener writes: I built a rocket in my garage. I no longer have a garage.
+letter5|[KNN Mailbag] A student writes: can you do homework in orbit?
+letter6|[KNN Mailbag] A fan writes: I watch every launch. Keep trying.
+letter7|[KNN Mailbag] A neighbour writes: the noise again. Good luck anyway.
+letter8|[KNN Mailbag] A painter writes: I painted your rocket before its shape could change.
+ad11|[Ad: Kerlington] Paper rockets for small budgets.
+ad12|[Ad: Reaction Systems] We push when you ask. Usually.
+ad13|[Ad: FLOOYD Dynamics] We research things so you do not have to.
+ad14|[Ad: Zaltonic Electronics] Wires in every colour. Some of them work.
+ad15|[Ad: Periapsis Rocket Supplies] Everything for the lowest point of your orbit.
+ad16|[Ad: Maxo Construction Toys] Parts that fit together. Instructions sold separately.
+ad17|[Ad: Moving Parts Experts Group] If it moves, it is probably ours.
+ad18|[Ad: WinterOwl Aircraft] Planes for people who want to see the runway again.
+letter9|[KNN Mailbag] A baker writes: I made a rocket cake. It exploded in the oven.
+letter10|[KNN Mailbag] A teacher writes: the whole class watches your launches.
+letter11|[KNN Mailbag] A fisher writes: a parachute scared my fish.
+letter12|[KNN Mailbag] A child writes: does the crew have a bedtime?
+letter13|[KNN Mailbag] A man writes: I want to be on the news too. Hello.
+letter14|[KNN Mailbag] An inventor writes: I have a new engine. I need volunteers.
+letter15|[KNN Mailbag] A mail carrier writes: I cannot deliver to orbit. Please stop asking.
+letter16|[KNN Mailbag] An astronomer writes: I thought I saw a new star. It was your stage.
+letter17|[KNN Mailbag] A grandfather writes: in my day, rockets were made of wood.
+letter18|[KNN Mailbag] A family writes: we wish the crew a good trip and a safe return.
+long_mission1|[Finn, in the field] This mission has lasted a while. Is everyone still cheerful?
+long_mission2|[Finn, in the field] Does the crew miss home?
+big_crew1|[Finn, in the field] That is a lot of people aboard. Do they all fit?
+big_crew2|[Finn, in the field] Who is in charge of such a big crew?
+big_rocket1|[Finn, in the field] That rocket is enormous. Was that needed?
+big_rocket2|[Finn, in the field] How heavy is that craft?
+mountain1|[Finn, in the field] They have landed very high up. Was that on purpose?
+mountain2|[Finn, in the field] How is the view from up the mountain?
+news1|[Orla, anchor] Weather: clear skies over the space center. A good day to launch.
+news2|[Orla, anchor] Weather: clouds over the mountains. Pilots, take care.
+news3|[Orla, anchor] Weather: rain over the ocean. The fish have not complained.
+news4|[Orla, anchor] Weather: cold at the poles. As usual.
+news5|[Orla, anchor] Weather: hot in the desert. Bring water and a helmet.
+news6|[Orla, anchor] Weather: light winds. Probably. We have lost our weather vane.
+news7|[Orla, anchor] Mun weather: not a cloud. No air either.
+news8|[Orla, anchor] Kerbin today: the rocket fair opens this weekend.
+news9|[Orla, anchor] Kerbin today: the museum is looking for used rocket parts.
+news10|[Orla, anchor] Kerbin today: record sandwich sales next to the launch pad.
+news11|[Orla, anchor] Kerbin today: a village asks for spent stages to land on a different village.
+news12|[Orla, anchor] Kerbin today: scientists confirm that space is still up.
+news13|[Orla, anchor] Sport: the rover race ends in a draw. Nobody finished.
+news14|[Orla, anchor] Sport: the engineers beat the pilots by one bolt.
+news15|[Orla, anchor] Traffic: there is a fuel tank in the road. Again.
+news16|[Orla, anchor] Business: decoupler prices are rising. Buy soon.
+news17|[Orla, anchor] The space center is reviewing its safety rules before the next launch.
+news18|[Orla, anchor] Engineers are studying recent failures to better protect crews.
+news19|[Orla, anchor] A storm warning for the coast. Launches could be delayed.
+news20|[Orla, anchor] The space council is debating next year's budget.
+news21|[Orla, anchor] Scientists are asking for more study before returning to the Mun.
+news22|[Orla, anchor] Concern is growing over debris in orbit. Solutions are being sought.
+news23|[Orla, anchor] Rescue teams have completed a training exercise at sea.
+news24|[Orla, anchor] Tracking stations are expanding their communications network.
+news25|[Orla, anchor] Doctors are studying how long flights affect crews.
+news26|[Orla, anchor] The space center promises clear reporting on every mission.
+news27|[Orla, anchor] Residents and the space center agree on new safe landing zones for spent stages.
+news28|[Orla, anchor] Today we remember the crews who opened the way to space.
+news29|[Orla, anchor] The space center opens an inquiry into an engine failure.
+news30|[Orla, anchor] Flight controllers ask for shorter shifts to avoid mistakes.
+news31|[Orla, anchor] The next launch window is approaching. Teams are ready.
+news32|[Orla, anchor] All capsule parachutes are being checked as a precaution.
+news33|[Orla, anchor] A tracking station has lost signal. Technicians are working on it.
+news34|[Orla, anchor] Scientists publish new data on the atmosphere.
+news35|[Orla, anchor] The museum opens a hall dedicated to the early missions.
+news36|[Orla, anchor] The astronaut school opens its doors to new candidates.
+news37|[Orla, anchor] Kerbin today: a festival celebrates the night of the stars.
+news38|[Orla, anchor] Kerbin today: capsule shaped hats are the new fashion.
+news39|[Orla, anchor] Kerbin today: the library wants its rocket manual back.
+news40|[Orla, anchor] Kerbin today: a park bans rockets during snack time.
+news41|[Orla, anchor] Sport: the parachute contest ends with no winner and no injuries.
+news42|[Orla, anchor] Traffic: a test rover is blocking the main gate.
+news43|[Orla, anchor] Business: used fuel tanks are cheaper. Check for cracks.
+news44|[Orla, anchor] Weather: fog at the launch pad. Do not lose the rocket.
+ad19|[Ad: Kerbin Insurance] We cover nearly everything. Explosions not included.
+ad20|[Ad: Launch Pad Sandwiches] Eat before launch. Or after.
+ad21|[Ad: Bubble Helmets] Round, shiny and nearly unbreakable.
+ad22|[Ad: Orbital Driving School] Learn to park at very high speed.
+ad23|[Ad: The Crater Hotel] Views of the Mun. Beds on Kerbin.
+ad24|[Ad: Strong Tape] It holds what the engineers forget.
+ad25|[Ad: Mechanics Academy] If you own a wrench, you have a future.
+ad26|[Ad: Big Eye Telescopes] See your lost stages from home.
+letter19|[KNN Mailbag] A nurse writes: take good care of the crew.
+letter20|[KNN Mailbag] A child writes: I drew your rocket in three colours.
+letter21|[KNN Mailbag] A driver writes: I listen to the news in my truck every day.
+letter22|[KNN Mailbag] A retired pilot writes: I miss the sound of the engines.
+letter23|[KNN Mailbag] A gardener writes: a thruster burned my flowers. Send seeds.
+letter24|[KNN Mailbag] A cook writes: what is for dinner in space?
+letter25|[KNN Mailbag] A listener writes: thank you for keeping my evenings company.
+letter26|[KNN Mailbag] A young fan writes: say hello to the stars for me.
+signon1|[Orla, anchor] Good evening. I am Orla Kerman, and this is the news.
+signon2|[Orla, anchor] Orla Kerman here. We will follow this mission carefully.
+signon3|[Orla, anchor] Kerbin News Network. My colleague Finn is already on the scene.
+field1|[Finn, in the field] Finn here! You will not believe this!
+field2|[Finn, in the field] Orla, I am live! I think.
+field3|[Finn, in the field] So exciting! I nearly dropped the microphone.
+field4|[Finn, in the field] Finn speaking, with fresh news!
+body_mun_soi|[Orla, anchor] The craft has reached the Mun. Our grey neighbour awaits.
+body_mun_land|[Finn, in the field] They are on the Mun! There is dust everywhere!
+body_minmus_soi|[Orla, anchor] Special report: the craft is approaching Minmus.
+body_minmus_land|[Finn, in the field] A landing on Minmus! It looks like mint ice cream!
+body_duna_soi|[Orla, anchor] Special report: after a long journey, the craft has reached Duna.
+body_duna_land|[Finn, in the field] Duna! Everything is red! What a day!
+body_eve_soi|[Orla, anchor] Special report: the craft has reached Eve, a hard world to leave.
+body_eve_land|[Finn, in the field] They are on Eve! Did anyone plan the way back?
+crewq1|[Finn, in the field] {kerbal}, how are you doing up there?
+crewa1|[{kerbal}] Fine. A bit cramped.
+crewq2|[Finn, in the field] {kerbal}, what do you miss most?
+crewa2|[{kerbal}] Hot food.
+crewq3|[Finn, in the field] {kerbal}, were you scared at liftoff?
+crewa3|[{kerbal}] Me? Only a little. Or a lot.
+crewq4|[Finn, in the field] {kerbal}, any message for home?
+crewa4|[{kerbal}] Hello everyone. Do not touch my things.
+crewq5|[Finn, in the field] {kerbal}, what can you see out of the window?
+crewa5|[{kerbal}] Something beautiful. I cannot find the words.
+crewq6|[Finn, in the field] {kerbal}, would you do it again?
+crewa6|[{kerbal}] Tomorrow, if they let me.
+recap_home|[Orla, anchor] The mission on Kerbin is over. The craft has been recovered. {recap}
+recap_mun|[Orla, anchor] Mission recap: they went to the Mun and came back. {recap}
+recap_minmus|[Orla, anchor] Mission recap: they visited Minmus and are home. {recap}
+recap_duna|[Orla, anchor] Mission recap: a historic journey to Duna. {recap}
+recap_eve|[Orla, anchor] Mission recap: they went to Eve and, remarkably, returned. {recap}
+recap_other|[Orla, anchor] Mission recap: a long journey has come to an end. {recap}
+follow_damage|[Orla, anchor] A follow-up: the craft was damaged on this flight. There will be a review.
+follow_fuel|[Orla, anchor] We understand the fuel nearly ran out. That was close.
+follow_lost|[Orla, anchor] Today we remember those who did not return from this mission.
