@@ -31,4 +31,4 @@ Open an issue and attach your `KSP.log`.
 - `Source/LonapseWrapper.cs`: from Lonapse by D3rpyy, CC0.
 - Voice clips: generated with third-party voice models, see `GameData/KerbinNews/CREDITS.txt`. The MIT license does not replace their terms.
 
-Made with help from Claude, an AI assistant.
+Made with help from Claude, an AI assistant that helped coding complicated parts during the development
