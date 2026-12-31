@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.6.1
+- Fixed the plugin failing to load in KSP
+
 ## 0.6.0
 - Named reporters, mission recaps, destination reports and crew interviews
 - Settings window in the stock KSP style

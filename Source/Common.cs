@@ -60,7 +60,7 @@ namespace KerbinNews
     public class Station : MonoBehaviour
     {
         internal static readonly Dictionary<System.Guid, Trip> Trips = new Dictionary<System.Guid, Trip>();
-        internal static readonly Queue<Recap> Recaps = new Queue<Recap>();
+        internal static readonly List<Recap> Recaps = new List<Recap>();
         KSP.UI.Screens.ApplicationLauncherButton button;
         PopupDialog window;
 
@@ -99,7 +99,7 @@ namespace KerbinNews
             if (t.Lost) recap.FollowUps.Add("follow_lost");
             else if (t.Damaged) recap.FollowUps.Add("follow_damage");
             else if (t.LowFuel) recap.FollowUps.Add("follow_fuel");
-            Recaps.Enqueue(recap);
+            Recaps.Add(recap);
         }
 
         void AddButton()
@@ -151,7 +151,7 @@ namespace KerbinNews
     public abstract class Speaker : MonoBehaviour
     {
         struct Item { public AudioClip Clip; public string Text; }
-        readonly Queue<Item> queue = new Queue<Item>();
+        readonly List<Item> queue = new List<Item>();
         static readonly Dictionary<string, string> subtitles = new Dictionary<string, string>();
         readonly List<AudioSource> lonapse = new List<AudioSource>();
         AudioSource voice;
@@ -191,7 +191,7 @@ namespace KerbinNews
                 text = text.Replace("{vessel}", v.GetDisplayName()).Replace("{body}", v.mainBody.bodyName);
             text = text.Replace("{kerbal}", kerbal).Replace("{recap}", recap);
             if (!Busy) queuedAt = Time.unscaledTime;
-            queue.Enqueue(new Item { Clip = clip, Text = text });
+            queue.Add(new Item { Clip = clip, Text = text });
             return true;
         }
 
@@ -243,7 +243,8 @@ namespace KerbinNews
             {
                 if (quiet)
                 {
-                    Item next = queue.Dequeue();
+                    Item next = queue[0];
+                    queue.RemoveAt(0);
                     voice.clip = next.Clip;
                     subtitle = next.Text;
                     voice.volume = GameSettings.VOICE_VOLUME;
@@ -288,7 +289,8 @@ namespace KerbinNews
         void Update()
         {
             if (Time.unscaledTime < startAt || !Speak() || Station.Recaps.Count == 0) return;
-            Recap r = Station.Recaps.Dequeue();
+            Recap r = Station.Recaps[0];
+            Station.Recaps.RemoveAt(0);
             if (!Config.On("recaps")) return;
             Say(r.Clip, "", r.Text);
             foreach (string f in r.FollowUps) Say(f);
